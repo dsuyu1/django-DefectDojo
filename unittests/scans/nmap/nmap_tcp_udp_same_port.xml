@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Wed Dec 30 01:42:54 2026 as: nmap -n -Pn -sS -sU -sV -p T:53,U:53 -oX dns_tcp_udp.xml 192.0.2.10 -->
+<nmaprun scanner="nmap" args="nmap -n -Pn -sS -sU -sV -p T:53,U:53 -oX dns_tcp_udp.xml 192.0.2.10" start="1798594974" startstr="Wed Dec 30 01:42:54 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="53"/>
+<scaninfo type="udp" protocol="udp" numservices="1" services="53"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1798594974" endtime="1798594980"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="192.0.2.10" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="domain" product="dnsmasq" version="2.91" method="probed" conf="10"><cpe>cpe:/a:thekelleys:dnsmasq:2.91</cpe></service></port>
+<port protocol="udp" portid="53"><state state="open" reason="udp-response" reason_ttl="64"/><service name="domain" product="dnsmasq" version="2.91" method="probed" conf="10"><cpe>cpe:/a:thekelleys:dnsmasq:2.91</cpe></service></port>
+</ports>
+<times srtt="102" rttvar="3767" to="100000"/>
+</host>
+<runstats><finished time="1798594980" timestr="Wed Dec 30 01:43:00 2026" summary="Nmap done at Wed Dec 30 01:43:00 2026; 1 IP address (1 host up) scanned in 6.57 seconds" elapsed="6.57" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
